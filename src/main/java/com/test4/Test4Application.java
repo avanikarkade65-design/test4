@@ -11,6 +11,7 @@ public class Test4Application {
 		int y = 200;
 		boolean isPresent = false;
 		float m = 10.3f;
+		char ch = 'x';
 		SpringApplication.run(Test4Application.class, args);
 	}
 
